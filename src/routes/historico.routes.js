@@ -1,4 +1,3 @@
-
 const express = require('express')
 const { autenticarJwt } = require('../middleware/autenticacaoJwt')
 const validarResultado = require('../middleware/validarResultado')

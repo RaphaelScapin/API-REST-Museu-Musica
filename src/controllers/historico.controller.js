@@ -1,4 +1,3 @@
-
 const historicoRepository = require('../repositories/historico.repository')
 
 async function listar(req, res, next) {
