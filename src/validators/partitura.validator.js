@@ -1,6 +1,6 @@
 const { body, param } = require('express-validator')
 
-//const anoAtual = new Date().getFullYear()
+const anoAtual = new Date().getFullYear()
 
 const validarPartitura = [
     body('nome')
@@ -22,8 +22,8 @@ const validarPartitura = [
     body('ano')
         .exists({ checkFalsy: true })
         .withMessage('O ano da partitura é obrigatório')
-        .isInt({ min: 0, max: 2025 }) //?pq 2025
-        .withMessage('O ano da partitura deve estar entre 0 e 2025'),
+        .isInt({ min: 0, max: anoAtual })
+        .withMessage(`O ano da partitura deve estar entre 0 e ${anoAtual}`),
 
     body('link_musica')
         .optional()
