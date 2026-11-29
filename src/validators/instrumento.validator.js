@@ -1,5 +1,6 @@
-
 const { body } = require('express-validator')
+
+const anoAtual = new Date().getFullYear()
 
 const validarInstrumento = [
     body('id_tipo')
@@ -22,8 +23,8 @@ const validarInstrumento = [
 
     body('ano_fabricacao')
         .optional({ nullable: true })
-        .isInt({ min: 1 })
-        .withMessage('O ano de fabricação deve ser um número inteiro positivo'),
+        .isInt({ min: 1, max: anoAtual })
+        .withMessage(`O ano de fabricação deve ser um número inteiro positivo menor que ${anoAtual}`),
 
     body('antigo_dono')
         .optional({ nullable: true })
