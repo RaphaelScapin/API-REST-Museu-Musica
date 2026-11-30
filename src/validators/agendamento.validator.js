@@ -1,8 +1,6 @@
 const { body, param } = require('express-validator')
 const { pool } = require('../config/database')
 
-const statusAgendamento = ['Finalizado', 'Cancelado']
-
 const validarAgendamento = [
     body('id_visitante')
         .exists({ checkFalsy: true })
@@ -10,6 +8,7 @@ const validarAgendamento = [
         .bail()
         .isInt({ min: 1 })
         .withMessage('O id do visitante deve ser um número maior ou igual a 1')
+        .bail()
         .custom(async (id) => {
             const [linhas] = await pool.query(
                 'SELECT id_visitante FROM visitante WHERE id_visitante = ?',
@@ -27,6 +26,7 @@ const validarAgendamento = [
         .bail()
         .isInt({ min: 1 })
         .withMessage('O id da exposição deve ser um número maior ou igual a 1')
+        .bail()
         .custom(async (id) => {
             const [linhas] = await pool.query(
                 'SELECT id_exposicao FROM exposicao WHERE id_exposicao = ?',
@@ -54,8 +54,8 @@ const validarAgendamento = [
 
     body('status_agendamento')
         .optional()
-        .isIn(statusAgendamento)
-        .withMessage('O status do agendamento deve ser "Finalizado" ou "Cancelado"'),
+        .isIn(['Agendado', 'Finalizado', 'Cancelado'])
+        .withMessage('O status do agendamento deve ser "Agendado", "Finalizado" ou "Cancelado"'),
 ]
 
 module.exports = { validarAgendamento }

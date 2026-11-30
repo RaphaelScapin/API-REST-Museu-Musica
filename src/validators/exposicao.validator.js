@@ -28,12 +28,30 @@ const validarExposicao = [
         .withMessage('A data de fim previsto é obrigatória')
         .bail()
         .isISO8601({ strict: true, strictSeparator: true })
-        .withMessage('Use uma data válida no formato AAAA-MM-DD'),
+        .withMessage('Use uma data válida no formato AAAA-MM-DD')
+        .custom((valor, { req }) => {
+            if (
+                /^\d{4}-\d{2}-\d{2}$/.test(req.body.data_inicio) &&
+                valor < req.body.data_inicio
+            ) {
+                throw new Error('A data final prevista não pode ser anterior à data de início')
+            }
+            return true
+        }),
 
     body('data_fim_real')
         .optional()
         .isISO8601({ strict: true, strictSeparator: true })
-        .withMessage('Use uma data válida no formato AAAA-MM-DD'),
+        .withMessage('Use uma data válida no formato AAAA-MM-DD')
+        .custom((valor, { req }) => {
+            if (
+                /^\d{4}-\d{2}-\d{2}$/.test(req.body.data_inicio) &&
+                valor < req.body.data_inicio
+            ) {
+                throw new Error('A data final real não pode ser anterior à data de início')
+            }
+            return true
+        }),
 
     body('status')
         .exists({ checkFalsy: true })

@@ -29,7 +29,7 @@ async function criar(dadosAgendamento) {
         id_exposicao: dadosAgendamento.id_exposicao,
         data_agendada: dadosAgendamento.data_agendada,
         hora_agendada: dadosAgendamento.hora_agendada,
-        status_agendamento: dadosAgendamento.status_agendamento
+        status_agendamento: dadosAgendamento.status_agendamento ?? 'Agendado'
     }
     const sql = 'INSERT INTO agendamento SET ?'
     const [resultado] = await pool.query(sql, [agendamento])

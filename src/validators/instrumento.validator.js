@@ -1,4 +1,5 @@
 const { body } = require('express-validator')
+const { pool } = require('../config/database')
 
 const anoAtual = new Date().getFullYear()
 
@@ -8,7 +9,18 @@ const validarInstrumento = [
         .withMessage('O id_tipo é obrigatório')
         .bail()
         .isInt({ min: 1 })
-        .withMessage('O id_tipo deve ser um número inteiro positivo'),
+        .withMessage('O id_tipo deve ser um número inteiro positivo')
+        .bail()
+        .custom(async (id) => {
+            const [linhas] = await pool.query(
+                'SELECT id_tipo FROM tipo_instrumento WHERE id_tipo = ?',
+                [id]
+            )
+            if (linhas.length === 0) {
+                throw new Error('O id deve pertencer a um tipo de instrumento real')
+            }
+            return true
+        }),
 
     body('nome')
         .exists({ checkFalsy: true })

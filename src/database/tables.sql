@@ -1,6 +1,6 @@
 CREATE TABLE exposicao(
     id_exposicao INT AUTO_INCREMENT PRIMARY KEY,
-    titulo VARCHAR(100) NOT NULL,
+    titulo VARCHAR(100) NOT NULL UNIQUE,
     descricao VARCHAR(250),
     data_inicio DATE NOT NULL,
     data_fim_previsto DATE NOT NULL,
@@ -22,14 +22,14 @@ CREATE TABLE agendamento(
     id_exposicao INT NOT NULL,
     data_agendada DATE NOT NULL,
     hora_agendada TIME NOT NULL,
-    status_agendamento VARCHAR(50),
+    status_agendamento enum('Agendado', 'Finalizado', 'Cancelado'),
     FOREIGN KEY (id_visitante) REFERENCES visitante(id_visitante),
     FOREIGN KEY (id_exposicao) REFERENCES exposicao(id_exposicao)
 );
 
 CREATE TABLE sala(
     num_sala INT PRIMARY KEY,
-    nome VARCHAR(100) NOT NULL,
+    nome VARCHAR(100) NOT NULL UNIQUE,
     descricao VARCHAR(200),
     capacidade INT NOT NULL
 );
@@ -63,7 +63,7 @@ CREATE TABLE historico (
     id_historico INT AUTO_INCREMENT PRIMARY KEY,
     id_agendamento INT NOT NULL UNIQUE,
     data_visita DATE,
-    status VARCHAR(50),
+    status enum('Finalizado', 'Cancelado'),
     FOREIGN KEY (id_agendamento)
         REFERENCES agendamento(id_agendamento)
 );
