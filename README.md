@@ -5,11 +5,12 @@ Repositório do projeto integrado do Museu da Música – Itu. A API REST existe
 ## Site institucional
 
 - `public/index.html`: página inicial.
-- `public/tour-virtual.html`: prévia ilustrada do Tour Virtual.
-- `public/css/`, `public/js/` e `public/img/`: estilos, interações e ilustrações locais.
+- `public/tour-virtual.html`: prévia fotográfica do Tour Virtual.
+- `public/css/`, `public/js/` e `public/img/`: estilos, interações e recursos locais do site.
+- `public/img-tour/`: fotografias do tour e dos cards de exposições.
 - `escopo_museu_itu.md`: escopo funcional e técnico do site.
 
-O tour 360° ainda não foi fornecido pelo museu. A página apresenta uma prévia ilustrada, identifica essa limitação e pode receber a URL de incorporação em `public/js/main.js`, na constante `TOUR_EMBED_URL`.
+O tour 360° ainda não foi fornecido pelo museu. A página apresenta uma prévia com fotografias reais de seis ambientes; Jardim permanece fora do seletor até haver uma fotografia desse espaço. A página pode receber a URL de incorporação em `public/js/main.js`, na constante `TOUR_EMBED_URL`.
 
 ## Executar o servidor Express
 

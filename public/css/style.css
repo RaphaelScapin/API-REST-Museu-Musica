@@ -162,7 +162,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3.2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.17); color: rgba(255,255,255,.58); font-size: .75rem; }
 
 .tour-hero { position: relative; display: flex; min-height: 28rem; align-items: center; overflow: hidden; padding: calc(var(--altura-nav) + 3.2rem) 0 3.5rem; color: #fff; background: #183c3d; }
-.tour-hero-image { position: absolute; inset: 0; background: url("../img/hero-tour.svg") center / cover no-repeat; }
+.tour-hero-image { position: absolute; inset: 0; background: url("../img-tour/fachada.jpg") center / cover no-repeat; }
 .tour-hero .hero-shade { background: linear-gradient(90deg, rgba(14, 37, 36, .87), rgba(18, 42, 40, .34)); }
 .tour-hero-content { position: relative; z-index: 1; }
 .tour-hero h1 { margin: 0 0 .75rem; font-family: var(--fonte-titulo); font-size: clamp(3.5rem, 8vw, 6rem); font-weight: 600; line-height: .95; }
