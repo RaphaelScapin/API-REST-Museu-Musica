@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
     descriptionText.textContent = option.dataset.description;
 
     if (announce && stageMessage) {
-      stageMessage.textContent = `${option.dataset.title}: prévia ilustrativa selecionada.`;
+      stageMessage.textContent = `Ambiente ${option.dataset.title} selecionado.`;
     }
   };
 

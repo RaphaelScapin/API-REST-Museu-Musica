@@ -8,7 +8,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Tour Virtual | Museu da Música – Itu">
   <meta property="og:description" content="Conheça os ambientes do Museu da Música – Itu antes da sua visita.">
-  <meta property="og:image" content="img/tour-preview.svg">
+  <meta property="og:image" content="img-tour/fachada.jpg">
   <meta name="theme-color" content="#0927a9">
   <title>Tour Virtual | Museu da Música – Itu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,7 +66,7 @@
     <section class="section-space tour-experience" id="experiencia">
       <div class="container">
         <div class="row align-items-end mb-4">
-          <div class="col-lg-8"><p class="eyebrow">Percorra os ambientes</p><h2 class="section-title">Sete pontos de descoberta.</h2></div>
+          <div class="col-lg-8"><p class="eyebrow">Percorra os ambientes</p><h2 class="section-title">Seis pontos de descoberta.</h2></div>
           <div class="col-lg-4"><p class="body-copy mb-0">Selecione um ambiente para ver sua imagem e uma breve descrição.</p></div>
         </div>
 
@@ -74,16 +74,16 @@
           <div class="tour-stage-column">
             <div class="tour-stage" id="tourStage" tabindex="-1" aria-label="Visualizador do tour virtual">
               <div class="tour-stage-placeholder" id="tourPlaceholder">
-                <img id="ambienteImagem" src="img/ambiente-fachada.svg" alt="Ilustração da fachada histórica do Museu da Música – Itu" width="1440" height="810">
+                <img id="ambienteImagem" src="img-tour/fachada.jpg" alt="Fotografia da fachada histórica do Museu da Música – Itu" width="1440" height="810">
                 <div class="stage-gradient"></div>
                 <div class="stage-caption">
                   <span class="stage-live-dot"></span>
-                  <span>Prévia ilustrativa</span>
+                  <span>Prévia dos ambientes</span>
                 </div>
                 <div class="stage-start">
-                  <span class="stage-note">Uma experiência em construção</span>
-                  <button class="play-tour-button" id="iniciarTour" type="button" aria-label="Iniciar a prévia ilustrativa do tour"><span aria-hidden="true">▶</span></button>
-                  <p id="stageMessage" aria-live="polite">O tour 360° ainda não está disponível. Explore as salas nesta prévia ilustrada.</p>
+                  <span class="stage-note">Fotografias do museu</span>
+                  <button class="play-tour-button" id="iniciarTour" type="button" aria-label="Iniciar a prévia fotográfica do tour"><span aria-hidden="true">▶</span></button>
+                  <p id="stageMessage" aria-live="polite">O tour 360° ainda não está disponível. Explore os seis ambientes pelas fotografias.</p>
                 </div>
                 <div class="stage-room-label" aria-hidden="true"><span>AMBIENTE ATUAL</span><strong id="stageRoomName">Fachada</strong></div>
               </div>
@@ -99,33 +99,29 @@
               <button class="tour-control-button" id="reiniciarTour" type="button"><span aria-hidden="true">↺</span> Reiniciar prévia</button>
               <a class="tour-control-button" id="abrirNovaAba" href="tour-virtual.html#experiencia" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span> Abrir em nova aba</a>
             </div>
-            <p class="tour-honesty-note">Esta página apresenta uma prévia ilustrativa. As imagens não são registros fotográficos dos ambientes e não substituem um tour 360° real.</p>
+            <p class="tour-honesty-note">Esta página apresenta fotografias reais de seis ambientes e não substitui um tour 360°.</p>
           </div>
 
           <aside class="room-panel" aria-labelledby="roomPanelTitle">
-            <div class="room-panel-heading"><div><p class="eyebrow">Escolha um espaço</p><h2 id="roomPanelTitle">Ambientes</h2></div><span class="room-count">07</span></div>
+            <div class="room-panel-heading"><div><p class="eyebrow">Escolha um espaço</p><h2 id="roomPanelTitle">Ambientes</h2></div><span class="room-count">06</span></div>
             <div class="room-list" role="group" aria-label="Selecionar ambiente do museu">
-              <button class="room-option active" type="button" aria-pressed="true" data-room="fachada" data-title="Fachada" data-image="img/ambiente-fachada.svg" data-alt="Ilustração da fachada histórica do Museu da Música – Itu" data-description="A casa construída em 1890 é a porta de entrada para histórias musicais de Itu. Tombada pelo CONDEPHAAT, ela integra a memória e a arquitetura da cidade.">
-                <img src="img/ambiente-fachada.svg" alt="" loading="lazy" width="120" height="80"><span><small>01 · EXTERIOR</small><strong>Fachada</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option active" type="button" aria-pressed="true" data-room="fachada" data-title="Fachada" data-image="img-tour/fachada.jpg" data-alt="Fotografia da fachada histórica do Museu da Música – Itu" data-description="A casa construída em 1890 é a porta de entrada para histórias musicais de Itu. Tombada pelo CONDEPHAAT, ela integra a memória e a arquitetura da cidade.">
+                <img src="img-tour/fachada.jpg" alt="" loading="lazy" width="120" height="80"><span><small>01 · EXTERIOR</small><strong>Fachada</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
-              <!-- CONTEÚDO PROVISÓRIO: substituir a descrição após validação com a equipe do museu. -->
-              <button class="room-option" type="button" aria-pressed="false" data-room="jardim" data-title="Jardim" data-image="img/ambiente-jardim.svg" data-alt="Ilustração do jardim do museu, com vegetação e caminho de entrada" data-description="Um espaço de acolhimento entre a rua e o casarão. O jardim compõe o conjunto histórico e prepara o visitante para percorrer as salas do museu.">
-                <img src="img/ambiente-jardim.svg" alt="" loading="lazy" width="120" height="80"><span><small>02 · EXTERIOR</small><strong>Jardim</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option" type="button" aria-pressed="false" data-room="popular" data-title="Música Popular" data-image="img-tour/sala1.jpg" data-alt="Fotografia de uma exposição de tambores no Museu da Música – Itu" data-description="Cururus e modas de viola são exemplos das expressões populares que fazem parte da história musical da região do Médio Tietê.">
+                <img src="img-tour/sala1.jpg" alt="" loading="lazy" width="120" height="80"><span><small>02 · MOSTRA</small><strong>Música Popular</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
-              <button class="room-option" type="button" aria-pressed="false" data-room="popular" data-title="Música Popular" data-image="img/ambiente-popular.svg" data-alt="Ilustração de instrumentos de corda e partitura da mostra de Música Popular" data-description="Cururus e modas de viola são exemplos das expressões populares que fazem parte da história musical da região do Médio Tietê.">
-                <img src="img/ambiente-popular.svg" alt="" loading="lazy" width="120" height="80"><span><small>03 · MOSTRA</small><strong>Música Popular</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option" type="button" aria-pressed="false" data-room="sacra" data-title="Música Sacra Ituana" data-image="img-tour/sala2.jpg" data-alt="Fotografia de uma partitura exposta no Museu da Música – Itu" data-description="Instrumentos raros e repertórios sacros contam parte da história musical religiosa da cidade, incluindo o órgão Cavaillé-Coll de 1883.">
+                <img src="img-tour/sala2.jpg" alt="" loading="lazy" width="120" height="80"><span><small>03 · MOSTRA</small><strong>Música Sacra Ituana</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
-              <button class="room-option" type="button" aria-pressed="false" data-room="marcial" data-title="Música Marcial, de Seresta e de Concerto" data-image="img/ambiente-marcial.svg" data-alt="Ilustração de instrumentos de sopro e partitura" data-description="Uma mostra dedicada a diferentes formações e repertórios: música marcial, serestas e música de concerto presentes na trajetória cultural de Itu.">
-                <img src="img/ambiente-marcial.svg" alt="" loading="lazy" width="120" height="80"><span><small>04 · MOSTRA</small><strong>Música Marcial, de Seresta e de Concerto</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option" type="button" aria-pressed="false" data-room="domestico" data-title="Música no Espaço Doméstico" data-image="img-tour/sala3.jpg" data-alt="Fotografia de um piano exposto no Museu da Música – Itu" data-description="Objetos e práticas do cotidiano ajudam a imaginar como a música ocupava os espaços domésticos e reunia famílias e comunidades.">
+                <img src="img-tour/sala3.jpg" alt="" loading="lazy" width="120" height="80"><span><small>04 · MOSTRA</small><strong>Música no Espaço Doméstico</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
-              <button class="room-option" type="button" aria-pressed="false" data-room="domestico" data-title="Música no Espaço Doméstico" data-image="img/ambiente-domestico.svg" data-alt="Ilustração de piano em uma sala de estar histórica" data-description="Objetos e práticas do cotidiano ajudam a imaginar como a música ocupava os espaços domésticos e reunia famílias e comunidades.">
-                <img src="img/ambiente-domestico.svg" alt="" loading="lazy" width="120" height="80"><span><small>05 · MOSTRA</small><strong>Música no Espaço Doméstico</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option" type="button" aria-pressed="false" data-room="marcial" data-title="Música Marcial, de Seresta e de Concerto" data-image="img-tour/sala5_1.jpg" data-alt="Fotografia de uma exposição sobre a história musical de Itu" data-description="Uma mostra dedicada a diferentes formações e repertórios: música marcial, serestas e música de concerto presentes na trajetória cultural de Itu.">
+                <img src="img-tour/sala5_1.jpg" alt="" loading="lazy" width="120" height="80"><span><small>05 · MOSTRA</small><strong>Música Marcial, de Seresta e de Concerto</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
-              <button class="room-option" type="button" aria-pressed="false" data-room="sacra" data-title="Música Sacra Ituana" data-image="img/ambiente-sacra.svg" data-alt="Ilustração de órgão de tubos e manuscrito da mostra de Música Sacra Ituana" data-description="Instrumentos raros e repertórios sacros contam parte da história musical religiosa da cidade, incluindo o órgão Cavaillé-Coll de 1883.">
-                <img src="img/ambiente-sacra.svg" alt="" loading="lazy" width="120" height="80"><span><small>06 · MOSTRA</small><strong>Música Sacra Ituana</strong></span><span class="room-arrow" aria-hidden="true">→</span>
-              </button>
-              <button class="room-option" type="button" aria-pressed="false" data-room="copista" data-title="O Mestre de Música e o Copista" data-image="img/ambiente-copista.svg" data-alt="Ilustração de mesa antiga com folhas de partitura e pena de escrita" data-description="A mesa de trabalho do copista Luigi Di Francesco aproxima o visitante dos processos de escrita, cópia e circulação da música.">
-                <img src="img/ambiente-copista.svg" alt="" loading="lazy" width="120" height="80"><span><small>07 · MOSTRA</small><strong>O Mestre de Música e o Copista</strong></span><span class="room-arrow" aria-hidden="true">→</span>
+              <button class="room-option" type="button" aria-pressed="false" data-room="copista" data-title="O Mestre de Música e o Copista" data-image="img-tour/copista.jpg" data-alt="Fotografia de móveis e documentos expostos no Museu da Música – Itu" data-description="A mesa de trabalho do copista Luigi Di Francesco aproxima o visitante dos processos de escrita, cópia e circulação da música.">
+                <img src="img-tour/copista.jpg" alt="" loading="lazy" width="120" height="80"><span><small>06 · MOSTRA</small><strong>O Mestre de Música e o Copista</strong></span><span class="room-arrow" aria-hidden="true">→</span>
               </button>
             </div>
           </aside>

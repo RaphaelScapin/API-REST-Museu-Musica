@@ -1,6 +1,6 @@
 # Museu da Música – Itu
 
-Site institucional responsivo do Museu da Música – Itu, desenvolvido como entrega do Projeto Integrador 2. Esta versão inclui a página inicial, uma prévia ilustrada do Tour Virtual e navegação compartilhada entre as páginas.
+Site institucional responsivo do Museu da Música – Itu, desenvolvido como entrega do Projeto Integrador 2. Esta versão inclui a página inicial, uma prévia fotográfica do Tour Virtual e navegação compartilhada entre as páginas.
 
 ## Estrutura
 
@@ -23,10 +23,18 @@ Site institucional responsivo do Museu da Música – Itu, desenvolvido como ent
 │   ├── tour-preview.svg
 │   ├── voluntariado.svg
 │   └── ambiente-*.svg
+├── img-tour/
+│   ├── fachada.jpg
+│   ├── sala1.jpg
+│   ├── sala2.jpg
+│   ├── sala3.jpg
+│   ├── sala5_1.jpg
+│   ├── copista.jpg
+│   └── órgão_portativo.jpeg
 └── README.md
 ```
 
-As ilustrações SVG são assets locais de demonstração, não fotografias do museu. Substitua-as por imagens institucionais autorizadas quando estiverem disponíveis, mantendo os textos alternativos e as proporções dos componentes.
+As seis fotografias do Tour Virtual estão em `img-tour/` e são usadas no seletor de ambientes. A foto `órgão_portativo.jpeg`, na mesma pasta, ilustra o card Música no Espaço Doméstico da página inicial. Jardim permanece fora do tour até haver uma fotografia real desse espaço. As ilustrações SVG permanecem como assets locais de demonstração para as demais páginas.
 
 ## Visualizar localmente
 
@@ -34,12 +42,12 @@ Abra `index.html` em um navegador ou use a extensão Live Server do VS Code na p
 
 ## Publicar no GitHub Pages
 
-1. Crie um repositório no GitHub. Mantenha `index.html` e `tour-virtual.html` na raiz do repositório e envie também as pastas `css/`, `js/` e `img/`.
+1. Crie um repositório no GitHub. Mantenha `index.html` e `tour-virtual.html` na raiz do repositório e envie também as pastas `css/`, `js/`, `img/` e `img-tour/`.
 2. Se ainda não houver repositório Git local, abra o terminal na pasta do projeto e execute:
 
    ```bash
    git init
-   git add index.html tour-virtual.html css js img README.md
+   git add index.html tour-virtual.html css js img img-tour README.md
    git commit -m "Publica site do Museu da Música de Itu"
    git branch -M main
    git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
@@ -56,7 +64,7 @@ Não é necessário processo de build, servidor próprio ou segredo no código p
 
 ## Tour Virtual
 
-O museu ainda não dispõe do tour 360° previsto no escopo. A página identifica essa limitação e oferece uma experiência de prévia com ilustrações, seletor de ambientes, descrições, tela cheia e opção de reiniciar. O controle de áudio permanece desativado porque não há áudio institucional fornecido.
+O museu ainda não dispõe do tour 360° previsto no escopo. A página identifica essa limitação e oferece uma experiência de prévia com fotografias, seletor de seis ambientes, descrições, tela cheia e opção de reiniciar. O controle de áudio permanece desativado porque não há áudio institucional fornecido.
 
 Quando o museu fornecer a URL de incorporação, configure a constante `TOUR_EMBED_URL` em `js/main.js`. Use apenas uma URL HTTPS (ou HTTP em ambiente de desenvolvimento) de um visualizador confiável que permita incorporação por `iframe`; confirme também que o serviço de destino autoriza a incorporação. A página inclui o título, o carregamento tardio e a permissão de tela cheia para esse iframe.
 
